@@ -1,9 +1,9 @@
 {
  "meta": {
   "lastRunId": "2026-12-25",
-  "lastRunAt": "2026-12-25T13:05:23.801Z",
-  "scanned": 141,
-  "added": 7
+  "lastRunAt": "2026-12-25T19:31:57.947Z",
+  "scanned": 157,
+  "added": 2
  },
  "jobs": [
   {
@@ -345,6 +345,76 @@
    ]
   },
   {
+   "id": "drushim-39400265",
+   "url": "https://www.drushim.co.il/job/39400265/253da86d/",
+   "title": "יוצר/ת תוכן וידאו מנוסה לסושיאל",
+   "company": "מדיקל אונליין",
+   "city": "ראשון לציון",
+   "scope": "משרה מלאה",
+   "mode": "משרד",
+   "experience": "שנתיים לפחות",
+   "category": "תוכן ווידאו",
+   "source": "דרושים",
+   "postedAt": "2026-12-25",
+   "foundAt": "2026-12-25",
+   "runId": "2026-12-25",
+   "foundTs": "2026-12-25T19:31:57.935Z",
+   "score": 25,
+   "reasons": [
+    "רעיון, תסריט, צילום ועריכה של רילס וטיקטוק, החוזקות שלך",
+    "Canva ותוכנות עריכת וידאו נדרשות, ואת עובדת איתן"
+   ],
+   "flags": [
+    "חובה: שנתיים לפחות ביצירת תוכן וידאו לעסקים, בלי זה לא בוחנים מועמדות",
+    "חובה: תיק עבודות עם סרטונים שנוצרו לעסקים (יש לך רק את העמוד שלך)",
+    "המודעה מציינת שזה לא תפקיד ג'וניור"
+   ],
+   "tip": "המודעה דורשת שנתיים ניסיון ומסננת בלי זה, אז הסיכוי נמוך. כדאי לשמור אותה כיעד, ובינתיים לצבור תיק של סרטונים שצילמת וערכת לעסקים אחרים.",
+   "letter": "שלום,\nראיתי את המודעה לתפקיד יוצר/ת תוכן וידאו לסושיאל במדיקל אונליין.\nאני מפתחת רעיונות, מצלמת ועורכת רילס וסרטוני טיקטוק ברמה גבוהה, ב-CapCut וב-Canva, ונוח לי מאוד מול מצלמה.\nניהלתי בעצמי עמוד עסקי באינסטגרם ובטיקטוק, ויצרתי לו את כל התוכן.\nבדצמבר 2026 אני מתחילה לימודי שיווק ומדיה חברתית, ואשמח להציג תיק עבודות.\nמצרפת קורות חיים, ואשמח לשיחה.",
+   "requirements": [
+    {
+     "t": "שנתיים לפחות ביצירת תוכן וידאו לעסקים או למותגים",
+     "must": true,
+     "s": "unmet"
+    },
+    {
+     "t": "ניסיון מוכח ביצירת Reels, TikTok ותוכן UGC",
+     "must": true,
+     "s": "partial"
+    },
+    {
+     "t": "ניסיון בניהול תוכן בעמודי Instagram ו-TikTok",
+     "must": true,
+     "s": "partial"
+    },
+    {
+     "t": "פיתוח רעיון, כתיבת תסריט, צילום ועריכה",
+     "must": true,
+     "s": "met"
+    },
+    {
+     "t": "היכרות מעמיקה עם טרנדים ושפת התוכן",
+     "must": true,
+     "s": "unknown"
+    },
+    {
+     "t": "שליטה ב-Canva ובתוכנות עריכת וידאו",
+     "must": true,
+     "s": "met"
+    },
+    {
+     "t": "תיק עבודות עם סרטונים שנוצרו לעסקים",
+     "must": true,
+     "s": "partial"
+    },
+    {
+     "t": "ניסיון עם משפיענים, כלי AI, Photoshop",
+     "must": false,
+     "s": "unmet"
+    }
+   ]
+  },
+  {
    "id": "drushim-39444421",
    "url": "https://www.drushim.co.il/job/39444421/117a3160/",
    "title": "אחראי/ית סושיאל",
@@ -406,6 +476,86 @@
      "t": "תואר ראשון רלוונטי",
      "must": false,
      "s": "unmet"
+    }
+   ]
+  },
+  {
+   "id": "secrettelaviv-events-digital-relations-coordinator",
+   "url": "https://jobs.secrettelaviv.com/job/events-digital-relations-coordinator/",
+   "title": "Events & Digital Relations Coordinator",
+   "company": "Association of Friends of Ichilov",
+   "city": "תל אביב",
+   "scope": "משרה מלאה",
+   "mode": "משרד",
+   "experience": "שנה",
+   "category": "שיווק כללי",
+   "source": "Secret Tel Aviv",
+   "postedAt": "2026-12-10",
+   "foundAt": "2026-12-25",
+   "runId": "2026-12-25",
+   "foundTs": "2026-12-25T19:31:57.936Z",
+   "score": 8,
+   "reasons": [
+    "כולל ניהול סושיאל, הפקת תוכן, צילום ועריכה",
+    "Canva הוא יתרון, ואת עובדת איתו"
+   ],
+   "flags": [
+    "חובה: עברית ואנגלית שוטפות בדיבור ובכתיבה",
+    "חובה: ניסיון בתיאום אירועים וביקורים",
+    "חובה: ניסיון מוכח בניהול סושיאל ואתרים"
+   ],
+   "tip": "דרישת האנגלית השוטפת והניסיון באירועים הן חסם, אז זו לא עדיפות. אם תגישי, הדגישי את הצילום והעריכה, ששם את חזקה.",
+   "letter": "Hello,\nI saw your posting for the Events & Digital Relations Coordinator role at the Association of Friends of Ichilov.\nI ran my own small business page on social media and created all of its content myself.\nI am strong in photography and video editing for social, and I work with Canva and CapCut.\nI am starting marketing and social media studies in December 2026.\nI am attaching my CV and would be happy to talk.",
+   "requirements": [
+    {
+     "t": "עברית ואנגלית שוטפות בדיבור ובכתיבה",
+     "must": true,
+     "s": "unmet"
+    },
+    {
+     "t": "ניסיון בתיאום אירועים, ביקורים ולוגיסטיקה",
+     "must": true,
+     "s": "unmet"
+    },
+    {
+     "t": "ניסיון מוכח בניהול סושיאל ואתרים",
+     "must": true,
+     "s": "partial"
+    },
+    {
+     "t": "כלי תזמון ואנליטיקס של Meta ו-LinkedIn",
+     "must": true,
+     "s": "unknown"
+    },
+    {
+     "t": "כתיבה חזקה בעברית ובאנגלית",
+     "must": true,
+     "s": "partial"
+    },
+    {
+     "t": "ניהול תוכן בסיסי באתר (CMS, SEO)",
+     "must": true,
+     "s": "unknown"
+    },
+    {
+     "t": "ראיונות וסטוריטלינג מול רופאים ותורמים",
+     "must": true,
+     "s": "unknown"
+    },
+    {
+     "t": "צילום, וידאו ועריכה בסיסית",
+     "must": true,
+     "s": "met"
+    },
+    {
+     "t": "סדר וארגון ודיסקרטיות",
+     "must": true,
+     "s": "unknown"
+    },
+    {
+     "t": "עיצוב גרפי (Canva)",
+     "must": false,
+     "s": "met"
     }
    ]
   },
